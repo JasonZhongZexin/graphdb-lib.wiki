@@ -10,7 +10,7 @@ After downloading the required library and header files, you need to add their p
 ```sh
 sudo mv graphdb-lib/include/* /usr/local/include/
 ```
-2. Since lgraph_client_cpp_rpc is a large file managed by Git LFS, you need to use git-lfs to pull it properly.
+2. Since ```lgraph_client_cpp_rpc``` is a large file managed by ```Git LFS```, you need to use git-lfs to pull it properly.
 ```sh
 # install git-lfs
 sudo apt install git-lfs
