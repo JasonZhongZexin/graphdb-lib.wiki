@@ -10,7 +10,21 @@ After downloading the required library and header files, you need to add their p
 ```sh
 sudo mv graphdb-lib/include/* /usr/local/include/
 ```
-2. Modify the main ```CMakeLists.txt``` file:
+2. Since lgraph_client_cpp_rpc is a large file managed by Git LFS, you need to use git-lfs to pull it properly.
+```sh
+# install git-lfs
+sudo apt install git-lfs
+# Install Git LFS (required for handling large files)
+sudo apt install git-lfs
+
+# Initialize Git LFS (only needed once per system)
+git lfs install
+
+# Pull the actual large files managed by Git LFS
+# (Make sure you're in the root directory of the Git repository)
+git lfs pull
+```
+3. Modify the main ```CMakeLists.txt``` file:
 * Go to line 137.
 * Update the lgraph_client_cpp_rpc path configuration with the path to your liblgraph_client_cpp_rpc.so file.
 ## Compiling SVF with TuGraph
